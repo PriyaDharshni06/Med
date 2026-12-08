@@ -1,0 +1,8 @@
+{
+  "name": "MEDINEXUS",
+  "description": "Global Medical Research & Intelligence Platform for AI-assisted literature synthesis, epidemiological surveillance, disease risk modeling, and international clinical collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
