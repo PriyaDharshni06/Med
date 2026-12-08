@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import type { PageRoute } from '../context/AuthContext.tsx';
 import { useScrollReveal } from '../hooks/useScrollReveal.ts';
 import { useStaggerReveal } from '../hooks/useStaggerReveal.ts';
+import { assetUrl } from '../api.ts';
 
 interface AboutPageProps {
   onNavigate: (page: PageRoute) => void;
@@ -40,7 +41,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         <div ref={aboutImageRef} className="lg:col-span-5">
           <div className="h-64 lg:h-full rounded-lg overflow-hidden border border-slate-200 bg-slate-100">
             <img
-              src="/src/assets/images/about_global_consortium_1796651635619.jpg"
+              src={assetUrl("/src/assets/images/about_global_consortium_1796651635619.jpg")}
               alt="MEDINEXUS international research consortium"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"

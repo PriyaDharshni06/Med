@@ -6,6 +6,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Relative base so the built site works from any sub-path, e.g.
+    // https://<user>.github.io/<repo>/ (GitHub Pages). Routing is hash-based.
+    base: './',
     plugins: [
       react(),
       tailwindcss(),

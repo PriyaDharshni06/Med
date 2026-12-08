@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ExternalLink } from 'lucide-react';
 import { useAuth } from '../context/AuthContext.tsx';
 import type { KnowledgeArticle } from '../types.ts';
+import { assetUrl } from '../api.ts';
 
 export const KnowledgeCenterPage: React.FC = () => {
   const { apiFetch } = useAuth();
@@ -54,7 +55,7 @@ export const KnowledgeCenterPage: React.FC = () => {
         <section className="bg-white border border-slate-200 rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
           <div className="lg:col-span-5 h-64 lg:h-auto bg-slate-100">
             <img
-              src={featured.imageUrl || '/src/assets/images/knowledge_biotech_lab_1796651637355.jpg'}
+              src={(featured.imageUrl ? assetUrl(featured.imageUrl) : assetUrl("/src/assets/images/knowledge_biotech_lab_1796651637355.jpg"))}
               alt={featured.title}
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"

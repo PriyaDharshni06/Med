@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Lock, Plus, ShieldCheck, Upload } from 'lucide-react';
 import { useAuth, type PageRoute } from '../context/AuthContext.tsx';
 import type { ClinicalCase } from '../types.ts';
+import { assetUrl } from '../api.ts';
 
 interface CaseStudiesPageProps {
   onNavigate: (page: PageRoute) => void;
@@ -411,7 +412,7 @@ export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({ onNavigate }) 
                 <div className="lg:col-span-5">
                   <div className="rounded-lg overflow-hidden border border-slate-200 bg-slate-950">
                     <img
-                      src={c.imageUrl}
+                      src={assetUrl(c.imageUrl)}
                       alt={c.imageCaption || c.title}
                       referrerPolicy="no-referrer"
                       className="w-full h-64 object-cover"

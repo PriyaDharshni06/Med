@@ -1975,6 +1975,17 @@
   ],
   "auditLogs": [
     {
+      "id": "aud_e8e92dd1c21d",
+      "timestamp": "2026-12-08T17:55:05.073Z",
+      "actorId": "anonymous",
+      "actorEmail": "guest",
+      "actorRole": "anonymous",
+      "action": "RUN_PREDICTION_MODEL_CVD_10YR",
+      "resource": "ml_research_engine",
+      "complianceTag": "PREDICTION",
+      "outcome": "SUCCESS"
+    },
+    {
       "id": "aud_e5c4902f19dc",
       "timestamp": "2026-12-08T06:53:06.539Z",
       "actorId": "anonymous",

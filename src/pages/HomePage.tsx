@@ -4,6 +4,7 @@ import type { PageRoute } from '../context/AuthContext.tsx';
 import { useHeroAnimation } from '../hooks/useHeroAnimation.ts';
 import { useScrollReveal } from '../hooks/useScrollReveal.ts';
 import { useStaggerReveal } from '../hooks/useStaggerReveal.ts';
+import { assetUrl } from '../api.ts';
 
 interface HomePageProps {
   onNavigate: (page: PageRoute) => void;
@@ -77,7 +78,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               <div className="h-72 sm:h-96 lg:h-full min-h-[340px] rounded-lg overflow-hidden border border-slate-200 bg-slate-100">
                 <img
                   ref={imageRef}
-                  src="/src/assets/images/hero_medinexus_research_1796651635445.jpg"
+                  src={assetUrl("/src/assets/images/hero_medinexus_research_1796651635445.jpg")}
                   alt="MEDINEXUS translational medical research and biophotonics institute"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
@@ -226,7 +227,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           <div ref={credibilityImageRef} className="lg:col-span-6">
             <div className="h-72 sm:h-80 lg:h-full min-h-[300px] rounded-lg overflow-hidden border border-slate-200 bg-slate-100">
               <img
-                src="/src/assets/images/about_global_consortium_1796651635619.jpg"
+                src={assetUrl("/src/assets/images/about_global_consortium_1796651635619.jpg")}
                 alt="International medical researchers collaborating inside an academic medical consortium atrium"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"

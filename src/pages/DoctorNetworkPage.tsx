@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { MessageSquare, Search, UserPlus } from 'lucide-react';
 import { useAuth, type PageRoute } from '../context/AuthContext.tsx';
 import type { ForumThread, UserProfile } from '../types.ts';
+import { assetUrl } from '../api.ts';
 
 interface DoctorNetworkPageProps {
   onNavigate: (page: PageRoute) => void;
@@ -194,7 +195,7 @@ export const DoctorNetworkPage: React.FC<DoctorNetworkPageProps> = ({ onNavigate
                   <div className="flex items-start gap-4">
                     {doc.avatarUrl ? (
                       <img
-                        src={doc.avatarUrl}
+                        src={assetUrl(doc.avatarUrl)}
                         alt={doc.fullName}
                         referrerPolicy="no-referrer"
                         className="w-16 h-16 rounded-md object-cover border border-slate-200 shrink-0"
